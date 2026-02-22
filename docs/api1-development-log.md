@@ -29,3 +29,10 @@ All unit tests passed, confirming the implementation meets requirements.
 ![04-green](./screenshots/04-jest-tests-green.png)
 
 ---
+
+## API Architecture Diagram
+Diagram showing the flow between the client, Express API endpoint, service layer, and JSON response.
+
+![05-architecture](./screenshots/05-api1-architecture-diagram.png)
+
+---
