@@ -19,3 +19,13 @@ Unit tests were executed before implementing the service.
 The tests failed as expected, confirming the TDD RED phase.
 
 ![03-red](./screenshots/03-jest-tests-red.png)
+
+---
+
+## GREEN Phase Passing Tests
+Service implemented and tests re-run.
+All unit tests passed, confirming the implementation meets requirements.
+
+![04-green](./screenshots/04-jest-tests-green.png)
+
+---
