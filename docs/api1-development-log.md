@@ -36,3 +36,21 @@ Diagram showing the flow between the client, Express API endpoint, service layer
 ![05-architecture](./screenshots/05-api1-architecture-diagram.png)
 
 ---
+
+## API Endpoint Testing Success
+
+POST /api/car-value tested with valid input.  
+API returned correct car value with HTTP 200 OK.
+
+![06-api-success](./screenshots/06-api-endpoint-success.png)
+
+---
+
+## API Endpoint Testing Error Case
+
+POST /api/car-value tested with invalid input.  
+API returned error response with HTTP 400.
+
+![07-api-error](./screenshots/07-api-endpoint-error.png)
+
+---
