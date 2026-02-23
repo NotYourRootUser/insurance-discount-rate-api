@@ -7,8 +7,9 @@
     "doc": "docs"
   },
   "scripts": {
-  "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
-},
+    "start": "node src/server.js",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
