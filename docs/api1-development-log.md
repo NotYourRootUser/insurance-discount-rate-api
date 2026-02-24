@@ -54,3 +54,11 @@ API returned error response with HTTP 400.
 ![07-api-error](./screenshots/07-api-endpoint-error.png)
 
 ---
+
+## API Route Testing (Supertest)
+Supertest was used to test the POST /api/car-value endpoint.
+All test suites and tests passed.
+
+![08-supertest](./screenshots/08-supertest-route-tests-pass.png)
+
+---
