@@ -1,5 +1,6 @@
-export function calcCarValue({ model, year }) {
-  // validate year must be a non negative number
+function calcCarValue({ model, year }) {
+  
+    // validate year must be a non negative number
   if (typeof year !== "number" || !Number.isFinite(year) || year < 0) {
     throw new Error("there is an error");
   }
@@ -20,3 +21,5 @@ export function calcCarValue({ model, year }) {
 
   return sum * 100 + year;
 }
+
+module.exports = { calcCarValue };

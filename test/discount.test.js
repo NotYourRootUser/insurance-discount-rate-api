@@ -1,5 +1,5 @@
 //telling Jest to look for a function called calculateDiscount from your discount.js file
-const { calculateDiscount } = require("../src/discount");
+const { calculateDiscount } = require("../src/services/discount");
 
 test("Driver exactly meets age threshold but lacks experience discount", () => {
   expect(calculateDiscount(25, 0)).toBe(5);

@@ -1,4 +1,4 @@
-const { calculateRiskRating, riskRating } = require("../src/riskRating");
+const { calculateRiskRating, riskRating } = require("../src/services/riskRating");
 
 describe("Tests related to claimHistory to determine risk rating", () => {
   test("Function has an input with only numbers included, throw an error", () => {

@@ -1,5 +1,5 @@
-import request from "supertest";
-import app from "../src/app.js";
+const request = require("supertest");
+const app = require("../app"); 
 
 describe("POST /api/car-value", () => {
 
@@ -38,3 +38,4 @@ describe("POST /api/car-value", () => {
   });
 
 });
+

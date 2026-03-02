@@ -1,4 +1,4 @@
-import { calcCarValue } from "../src/services/carValue.service.js";
+const { calcCarValue } = require("../src/services/carValue.service");
 
 describe("API1 calcCarValue", () => {
   test("Accord 2005 returns 6405", () => {
