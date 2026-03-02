@@ -1,10 +1,10 @@
 const express = require("express");
-const { calculateDiscount } = require("./src/discount");
-app.use(express.json());
+const dotenv = require("dotenv");
+
 dotenv.config();
 
+const { calculateDiscount } = require("./src/discount");
 // Export app so it can be used in tests with supertest
-const dotenv = require("dotenv");
 const { calculateRiskRating } = require("./src/riskRating");
 
 
@@ -12,6 +12,8 @@ const { calculateRiskRating } = require("./src/riskRating");
 
 // Create the Express app
 const app = express();
+app.use(express.json());
+
 
 // Allow the app to read JSON from request bodies
 app.use(express.json());
